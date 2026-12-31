@@ -5,7 +5,7 @@ kategorie: Medien
 teaser: Der Markt würdigt das ehrenamtliche Engagement des Freundeskreises für
   Flüchtlinge Ahrensburg anlässlich seiner Nominierung für den Bürger- und
   Demokratiepreis 2026.
-bild: images/uploads/2026-12-31-markt-stormarn-alltagshelden-freundeskreis.png
+bild: images/uploads/2026-12-31-markt-stormarn-alltagshelden-freundeskreis-2.png
 ---
 **Die Nominierung für den Schleswig-Holsteinischen Bürger- und Demokratiepreis 2026 findet auch in der lokalen Presse Beachtung. Unter der Überschrift „Ein Dank an die Alltagshelden“ berichtet der Markt über unseren Verein und unsere erfolgreiche Jobvermittlung.**
 
